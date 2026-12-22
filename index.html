@@ -9,17 +9,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --pink-bg-1: #ffd6e8;
-      --pink-bg-2: #ffb6d6;
-      --pink-main: #ff5fa2;
-      --pink-deep: #c93272;
-      --pink-soft: #fff0f7;
+      --pink-bg-1: #ffb8d8;
+      --pink-bg-2: #f487b8;
+      --pink-main: #eb478e;
+      --pink-deep: #ad1f5d;
+      --pink-soft: #ffe4f0;
       --blue-hint: #cfeaff;
-      --blue-accent: #6bbcf7;
-      --ink: #3c2230;
-      --ink-muted: #7a5266;
-      --card-bg: #fff9fc;
-      --shadow-soft: 0 14px 36px rgba(201, 50, 114, 0.16);
+      --blue-accent: #5cb2f2;
+      --ink: #341928;
+      --ink-muted: #6e3d57;
+      --card-bg: #fff5fa;
+      --shadow-soft: 0 14px 36px rgba(173, 31, 93, 0.22);
     }
 
     * {
@@ -36,9 +36,9 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       background:
-        radial-gradient(circle at 12% 10%, rgba(207, 234, 255, 0.85) 0%, transparent 40%),
-        radial-gradient(circle at 90% 88%, rgba(107, 188, 247, 0.35) 0%, transparent 42%),
-        linear-gradient(160deg, var(--pink-soft) 0%, var(--pink-bg-1) 52%, var(--pink-bg-2) 100%);
+        radial-gradient(circle at 12% 10%, rgba(207, 234, 255, 0.72) 0%, transparent 40%),
+        radial-gradient(circle at 90% 88%, rgba(92, 178, 242, 0.28) 0%, transparent 42%),
+        linear-gradient(160deg, var(--pink-soft) 0%, var(--pink-bg-1) 50%, var(--pink-bg-2) 100%);
       touch-action: pan-y;
     }
 
@@ -81,7 +81,7 @@
       height: 8px;
       border-radius: 999px;
       border: none;
-      background: rgba(255, 95, 162, 0.28);
+      background: rgba(173, 31, 93, 0.25);
       cursor: pointer;
       transition: all 0.28s ease;
     }
@@ -89,7 +89,7 @@
     .dot-btn.active {
       width: 44px;
       background: linear-gradient(90deg, var(--pink-main), var(--blue-accent));
-      box-shadow: 0 2px 10px rgba(201, 50, 114, 0.28);
+      box-shadow: 0 2px 10px rgba(173, 31, 93, 0.34);
     }
 
     .page-label {
@@ -156,7 +156,7 @@
       width: 140px;
       height: 140px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(107, 188, 247, 0.38), transparent 72%);
+      background: radial-gradient(circle, rgba(92, 178, 242, 0.34), transparent 72%);
       pointer-events: none;
     }
 
@@ -166,7 +166,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--pink-deep);
-      background: #ffe3f0;
+      background: #ffd6e9;
       border: 1.5px solid var(--blue-hint);
       padding: 6px 14px;
       border-radius: 999px;
@@ -187,23 +187,13 @@
       width: 100%;
       height: 100%;
       overflow: visible;
-      filter: drop-shadow(0 10px 18px rgba(201, 50, 114, 0.18));
+      filter: drop-shadow(0 10px 18px rgba(173, 31, 93, 0.24));
+      animation: flowerFloat 4.4s ease-in-out infinite;
     }
 
-    .petal-anim {
-      transform-box: fill-box;
-      transform-origin: 50% 100%;
-      animation: bloomPetal 1.1s cubic-bezier(0.2, 1.25, 0.4, 1) backwards, gentlePulse 3.6s ease-in-out 1.15s infinite;
-    }
-
-    @keyframes bloomPetal {
-      0% { transform: scale(0.1); opacity: 0; }
-      100% { transform: scale(1); opacity: 1; }
-    }
-
-    @keyframes gentlePulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.05); }
+    @keyframes flowerFloat {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(1.04) rotate(3deg); }
     }
 
     .hero-copy {
@@ -226,7 +216,7 @@
     }
 
     .hero-sub span {
-      color: #2f86cf;
+      color: #267bc2;
       font-weight: 700;
     }
 
@@ -260,7 +250,7 @@
     }
 
     .msg-tab {
-      border: 1.5px solid rgba(255, 95, 162, 0.4);
+      border: 1.5px solid rgba(173, 31, 93, 0.42);
       background: #ffffff;
       color: var(--pink-deep);
       font-weight: 700;
@@ -274,7 +264,7 @@
       background: var(--pink-main);
       color: #ffffff;
       border-color: var(--pink-main);
-      box-shadow: 0 4px 12px rgba(255, 95, 162, 0.35);
+      box-shadow: 0 4px 12px rgba(173, 31, 93, 0.35);
     }
 
     .message-card {
@@ -324,7 +314,7 @@
       padding: 14px 14px 28px;
       border-radius: 10px;
       border: 1.5px solid var(--blue-hint);
-      box-shadow: 0 18px 36px rgba(201, 50, 114, 0.16);
+      box-shadow: 0 18px 36px rgba(173, 31, 93, 0.22);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -411,7 +401,7 @@
     .nav-btn.primary {
       background: linear-gradient(135deg, var(--pink-main), var(--pink-deep));
       color: #ffffff;
-      box-shadow: 0 8px 20px rgba(201, 50, 114, 0.3);
+      box-shadow: 0 8px 20px rgba(173, 31, 93, 0.34);
     }
 
     .nav-btn:disabled {
@@ -443,31 +433,31 @@
             <div class="flower-wrap">
               <svg class="flower-svg" viewBox="0 0 200 200" aria-hidden="true">
                 <g transform="rotate(0 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff94c2" style="animation-delay:0s,1.1s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#f76ba8" />
                 </g>
                 <g transform="rotate(45 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff7ab3" style="animation-delay:0.06s,1.16s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#eb478e" />
                 </g>
                 <g transform="rotate(90 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ffa8cd" style="animation-delay:0.12s,1.22s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#ff8ac0" />
                 </g>
                 <g transform="rotate(135 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff7ab3" style="animation-delay:0.18s,1.28s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#eb478e" />
                 </g>
                 <g transform="rotate(180 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff94c2" style="animation-delay:0.24s,1.34s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#f76ba8" />
                 </g>
                 <g transform="rotate(225 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff7ab3" style="animation-delay:0.30s,1.40s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#eb478e" />
                 </g>
                 <g transform="rotate(270 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ffa8cd" style="animation-delay:0.36s,1.46s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#ff8ac0" />
                 </g>
                 <g transform="rotate(315 100 100)">
-                  <ellipse class="petal-anim" cx="100" cy="54" rx="20" ry="38" fill="#ff7ab3" style="animation-delay:0.42s,1.52s" />
+                  <path d="M100 22 C122 52, 122 82, 100 100 C78 82, 78 52, 100 22 Z" fill="#eb478e" />
                 </g>
-                <circle cx="100" cy="100" r="24" fill="#ffe680" stroke="#6bbcf7" stroke-width="4" />
-                <circle cx="92" cy="93" r="4" fill="#ffffff" opacity="0.9" />
+                <circle cx="100" cy="100" r="24" fill="#ffe680" stroke="#5cb2f2" stroke-width="4" />
+                <circle cx="92" cy="93" r="4" fill="#ffffff" opacity="0.92" />
               </svg>
             </div>
 
@@ -539,17 +529,17 @@
       },
       {
         paragraphs: [
-          "Through it all my doll, I just want you to know how proud I am of you.",
-          "Everything that you have went through, every tear, every delay, every lesson, it didn't break you as it had planned but it built you, it guided you and helped you become exactly who you needed to be.🤍",
-          "I've watched you grow, and you're still growing, into such a remarkable woman. Strong, soft, wise, and full of light. You truly deserve the life you have planned for yourself, and I know God is going to give it to you, piece by piece.I pray that God gives you the strength and also the patience and I’ll be here watching it all take place. ❤️🤞🏽",
-          "I adore you so much even more than you can imagine actually. I appreciate you more than words can say or even describe . ❤️🤞🏽Thank you for being in my life, for staying, for loving me the way you doo, for always finding humour even in the serious situations because you knew that I needed that . You are my Blessing, for real.I love you, Star Girl, always.💋💋💋💋"
+          "And then came varsity sana I can write a book. We walked in with all our hopes and aspirations, everything planned out in our heads. We thought we knew exactly how the years would go, who we would become, and how life would turn out.",
+          "But varsity showed us what it really was. It wasn't what we expected. It stretched us, it humbled us so bad ngl😭😭😭, it broke some of our plans and rewrote them. There were moments we didn't understand, seasons that didn't make sense.",
+          "But my girl looking at you now, I see it all working for your good it might not seem like it but it will  eventually. Every disappointment, every lesson, every hard experience grew you. It it there to shape  you. It made you into the strong, wise, beautiful woman you are today. We didn't get the varsity we planned, but you became the woman God planned.❤️"
         ]
       },
       {
         paragraphs: [
-          "And then came varsity sana I can write a book. We walked in with all our hopes and aspirations, everything planned out in our heads. We thought we knew exactly how the years would go, who we would become, and how life would turn out.",
-          "But varsity showed us what it really was. It wasn't what we expected. It stretched us, it humbled us so bad ngl😭😭😭, it broke some of our plans and rewrote them. There were moments we didn't understand, seasons that didn't make sense.",
-          "But my girl looking at you now, I see it all working for your good it might not seem like it but it will  eventually. Every disappointment, every lesson, every hard experience grew you. It it there to shape  you. It made you into the strong, wise, beautiful woman you are today. We didn't get the varsity we planned, but you became the woman God planned.❤️"
+          "Through it all my doll, I just want you to know how proud I am of you.",
+          "Everything that you have went through, every tear, every delay, every lesson, it didn't break you as it had planned but it built you, it guided you and helped you become exactly who you needed to be.🤍",
+          "I've watched you grow, and you're still growing, into such a remarkable woman. Strong, soft, wise, and full of light. You truly deserve the life you have planned for yourself, and I know God is going to give it to you, piece by piece.I pray that God gives you the strength and also the patience and I’ll be here watching it all take place. ❤️🤞🏽",
+          "I adore you so much even more than you can imagine actually. I appreciate you more than words can say or even describe . ❤️🤞🏽Thank you for being in my life, for staying, for loving me the way you doo, for always finding humour even in the serious situations because you knew that I needed that . You are my Blessing, for real.I love you, Star Girl, always.💋💋💋💋"
         ]
       }
     ];
@@ -642,7 +632,7 @@
     resizeCanvas();
 
     function burstConfetti(count = 55) {
-      const colors = ["#ff5fa2", "#ffa8cd", "#ffd6e8", "#6bbcf7", "#cfeaff", "#ffe680"];
+      const colors = ["#eb478e", "#ad1f5d", "#ff8ac0", "#5cb2f2", "#cfeaff", "#ffe680"];
       for (let i = 0; i < count; i++) {
         particles.push({
           x: Math.random() * canvas.width,
